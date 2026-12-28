@@ -8,7 +8,7 @@
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F0F0EC">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#09090A">
-<!-- Tab icon: the rosette (his pick B, 2026-11-06), light or dark to match the browser, like the page -->
+<!-- tab icon, switches with dark mode -->
 <link rel="icon" href="img/icon-light-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="img/icon-light-192.png" sizes="192x192" type="image/png">
 <script>
@@ -26,7 +26,7 @@
 <meta property="og:description" content="Sometimes when I’m bored, I build stuff ^_^">
 <meta property="og:url" content="https://jeremysubiakto.github.io/links/">
 <meta property="og:type" content="website">
-<!-- Share picture: the name card in dark (his pick B, 2026-11-06). Apps fetch it from their own servers, so the address is absolute. -->
+<!-- link preview, needs the full url -->
 <meta property="og:image" content="https://jeremysubiakto.github.io/links/img/share.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -36,11 +36,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..800&display=swap" rel="stylesheet">
 <style>
-/* Bento, as Jeremy picked it on 2026-11-06: rounded tiles in two sizes, follows the phone's dark or light setting,
-   initials, his own line, each build with a line and a picture, and brand-colored buttons for LinkedIn and GitHub.
-   Extras, his picks on 2026-11-06 (data-extras="face lamp"): a live ^_^ face in a faint red seal beside his name
-   (data-stamp="seal"), and the UV lamp, which shows a hidden violet print under the finger or mouse. The rosette and
-   wave band from the SQL Lab are gone; he found them redundant next to the SQL picture. */
+/* bento grid, light and dark */
 :root{
   color-scheme:light dark;
   --f:"Geist",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
@@ -67,7 +63,7 @@ body{margin:0;background:var(--bg);color:var(--tx);font:400 15px/1.4 var(--f)}
 .av{flex:none;display:grid;place-items:center;width:60px;height:60px;border-radius:50%;background:var(--av);color:var(--avt);font:600 21px/1 var(--f);letter-spacing:-.02em}
 h1{margin:0;font:600 21px/1.15 var(--f);letter-spacing:-.02em}
 .line{margin:3px 0 0;font-size:14.5px;color:var(--tx2)}
-/* Each build tile shows a small drawing of its key moment instead of a screenshot. The drawings follow light and dark. */
+/* the little drawings in the tiles */
 .art{display:block;position:relative;height:150px;overflow:hidden}
 .go-low .go{top:auto;bottom:14px}
 .go-low .cap{padding-right:56px}
@@ -101,7 +97,7 @@ h1{margin:0;font:600 21px/1.15 var(--f);letter-spacing:-.02em}
   .c-sql{--bga:#06171E;--ed:#0E2830;--ink:#E8F0EC;--kw:#B79CFF;--mut:#6F8A86}
   .c-xl{--sh:#1B1B1E;--hd:#26262A;--ln:#34343A;--ink:#EDEDED;--mut:#8E8E96;background:#231E0C}
 }
-/* C++ Quest: its first program and output, in its Neon Night colours (always dark, like Macro) */
+/* c++ quest tile, always dark */
 .c-cqc{padding:14px;background:radial-gradient(130% 120% at 85% 0%,#3A1640 0%,#120B1F 62%)}
 .c-cqc .ed{display:grid;align-content:start;gap:3px;height:100%;padding:10px 12px;border-radius:12px;background:rgba(26,15,46,.92);border:1px solid rgba(178,165,255,.2);color:#D9C1D2;font:500 11px/1.3 ui-monospace,SFMono-Regular,Menlo,monospace;overflow:hidden}
 .c-cqc .ln{display:flex;gap:10px;white-space:pre}
@@ -114,7 +110,7 @@ h1{margin:0;font:600 21px/1.15 var(--f);letter-spacing:-.02em}
 .cq-run{display:flex;align-items:center;gap:10px;margin-top:7px;white-space:nowrap}
 .cq-run b{padding:5px 11px;border-radius:999px;background:linear-gradient(90deg,#FF6FAE,#FFA587);color:#1A0F2E;font:700 11px/1 var(--f)}
 .cq-run span{color:#7EE8C4}
-/* Very narrow phones: a smaller code font so the SQL query still fits */
+/* small phones, so the query fits */
 @media (max-width:359px){.c-sql{grid-template-columns:1.7fr 1fr}.c-sql .ed{font-size:9.5px}}
 .cap{display:grid;gap:3px;padding:12px 14px 14px}
 .t{font:600 16px/1.2 var(--f);letter-spacing:-.01em}
@@ -122,7 +118,7 @@ h1{margin:0;font:600 21px/1.15 var(--f);letter-spacing:-.02em}
 .chip{justify-self:start;margin-top:6px;padding:4px 9px;border-radius:999px;background:var(--chip);font:500 12px/1.2 var(--f);color:var(--tx2)}
 .go{position:absolute;right:10px;top:10px;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--goa);color:var(--tx);box-shadow:0 1px 3px rgba(0,0,0,.2)}
 .go svg{width:16px;height:16px}
-/* LinkedIn and GitHub share the column next to Excel Lab: brand color, white logo, arrow */
+/* linkedin + github */
 .socials{display:grid;grid-template-rows:1fr 1fr;gap:10px;min-width:0}
 .btn{justify-content:space-between;gap:12px;padding:14px;color:#FFFFFF}
 .btn .go{position:static}
@@ -137,7 +133,7 @@ a.li:hover{background:var(--li-hover);border-color:var(--li-hover)}
 a.gh:hover{background:var(--gh-hover);border-color:var(--gh-hover)}
 a.tile:active{transform:scale(.99)}
 a.tile:focus-visible{outline:3px solid var(--tx);outline-offset:3px}
-/* The live ^_^ face, stamped faintly in the corner of the name tile, with worn ink from a speckled mask */
+/* the ^_^ stamp */
 .me.stamped > div{padding-right:68px}
 .stamp{position:absolute;top:50%;right:16px;translate:0 -50%;z-index:2;display:grid;justify-items:center;align-content:center;color:var(--ink,var(--tx));opacity:var(--op,.32);rotate:var(--rot,-6deg);cursor:pointer;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent;-webkit-mask:var(--grain,none) 0 0/96px 96px;mask:var(--grain,none) 0 0/96px 96px}
 .stamp:focus-visible{outline:none;opacity:.75}
@@ -146,7 +142,7 @@ a.tile:focus-visible{outline:3px solid var(--tx);outline-offset:3px}
 .st-seal b{font-size:15px}
 .stamp.press{animation:press .32s cubic-bezier(.2,1.5,.4,1)}
 @keyframes press{from{scale:1.35;opacity:0}}
-/* The UV lamp: a hidden violet print, shown only in a soft circle under the finger or mouse */
+/* uv light: hidden print that shows under your finger or mouse */
 .lamp{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:5;opacity:0;transition:opacity .45s ease;mix-blend-mode:var(--uv-blend);-webkit-mask-image:radial-gradient(circle 130px at var(--mx,50%) var(--my,50%),#000 0,rgba(0,0,0,.72) 40%,transparent 100%);mask-image:radial-gradient(circle 130px at var(--mx,50%) var(--my,50%),#000 0,rgba(0,0,0,.72) 40%,transparent 100%)}
 .lamp.on{opacity:1}
 .lamp canvas{position:absolute;left:var(--lx,50%);top:var(--ly,50%);translate:-50% -50%}
@@ -233,7 +229,7 @@ a.tile:focus-visible{outline:3px solid var(--tx);outline-offset:3px}
   </main>
 </div>
 <script>
-/* The extras: the live ^_^ seal and the UV lamp. Without JavaScript the page is the same, minus both. */
+/* the ^_^ stamp and the uv light, the page works without them */
 (function () {
   'use strict';
   const root = document.documentElement;
@@ -244,7 +240,7 @@ a.tile:focus-visible{outline:3px solid var(--tx);outline-offset:3px}
   const whenIdle = (fn) => (window.requestIdleCallback ? requestIdleCallback(fn, { timeout: 1200 }) : setTimeout(fn, 150));
   const STYLES = ['seal'];
 
-  /* The hidden UV print, ported from the SQL Lab: a violet rosette, rings of microprint and his initials */
+  /* draws the hidden uv print (same one as in the sql lab) */
   const TAU = Math.PI * 2;
   const LACE = [[18, 0.12, 0.075, 9, 0, 0, 0, 0.8], [27, 0.3, 0.07, 9, 0.022, 27, 1, 0.95], [36, 0.5, 0.095, 12, 0.03, 36, 1, 1], [48, 0.74, 0.1, 16, 0.03, 48, 1, 1], [64, 0.93, 0.035, 32, 0, 0, 0, 0.75]];
   const UV = { light: '86,32,208', dark: '168,132,255' };
@@ -275,7 +271,7 @@ a.tile:focus-visible{outline:3px solid var(--tx);outline-offset:3px}
     });
     return c;
   }
-  /* Microprint: the text repeated round a circle, in narrowed capitals */
+  /* tiny text in a circle */
   function ring(c, text, r, px) {
     c.save();
     c.font = '700 ' + px + 'px Geist, system-ui, sans-serif';
@@ -321,7 +317,7 @@ a.tile:focus-visible{outline:3px solid var(--tx);outline-offset:3px}
     c.globalAlpha = 1;
   }
 
-  /* Worn ink: a speckled mask, so the stamp looks pressed by hand */
+  /* speckles, so the stamp looks a bit worn */
   function grain() {
     const c = document.createElement('canvas');
     c.width = c.height = 96;
@@ -359,7 +355,7 @@ a.tile:focus-visible{outline:3px solid var(--tx);outline-offset:3px}
     const tile = document.querySelector('.me');
     tile.append(st);
     tile.classList.add('stamped');
-    /* Resting, blinking, a build tile under your finger, LinkedIn, GitHub, bored, and the faces a tap cycles through */
+    /* all the faces */
     const F = { rest: '^_^', blink: '-_-', tile: '^o^', li: '^_~', gh: '*_*', bored: '._.', taps: ['^o^', '>_<', '^_~', 'o_o', '^_^'] };
     let mood = '', k = 0, idle = 0, blinkT = 0;
     const set = (s) => {
@@ -456,7 +452,7 @@ a.tile:focus-visible{outline:3px solid var(--tx);outline-offset:3px}
   }
   grain();
   apply();
-  /* The print's violet and blend change with dark or light, so redraw on a switch */
+  /* redraw when dark mode changes */
   const scheme = matchMedia('(prefers-color-scheme: dark)');
   if (scheme.addEventListener) scheme.addEventListener('change', apply);
   window.LinkExtras = { apply };
