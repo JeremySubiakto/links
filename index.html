@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Jeremy Subiakto</title>
-<meta name="description" content="Jeremy Subiakto makes extensive free courses for SQL, Excel and C++, and Macro, a food and workout tracker with Indonesian food in it.">
+<meta name="description" content="Jeremy Subiakto makes extensive free courses for SQL, Excel and C++, and Macro, an app that tracks your food, workouts and fasts, Indonesian food included.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#15171a">
@@ -38,10 +38,11 @@ html{-webkit-text-size-adjust:100%;background:var(--bg);transition:background-co
 body{background:var(--bg);color:var(--ink);font-family:Literata,"Georgia wide",Georgia,serif;font-optical-sizing:auto;transition:background-color .3s,color .3s}
 main{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;padding:max(26px,env(safe-area-inset-top)) max(22px,env(safe-area-inset-right)) max(22px,env(safe-area-inset-bottom)) max(22px,env(safe-area-inset-left))}
 
-.say{font-size:clamp(23px,8.15vw,70px);line-height:1.26;font-weight:420;letter-spacing:-.018em;text-wrap:pretty;max-width:19em}
+.say{font-size:clamp(21px,7.2vw,62px);font-size:clamp(21px,min(7.2vw,4.5svh),62px);line-height:1.26;font-weight:420;letter-spacing:-.018em;text-wrap:pretty;max-width:19em}
 a{color:inherit;text-decoration-line:underline;text-decoration-color:var(--c);text-decoration-thickness:.095em;text-underline-offset:.13em;text-decoration-skip-ink:none;-webkit-tap-highlight-color:transparent;border-radius:2px}
 .say a{white-space:nowrap;padding:.2em 0;transition:color .12s}
-.say .sql,.say .excel{padding:.33em 0}
+.say .sql{padding:.39em 0}
+.say .excel,.say .cpp{padding:.3em 0}
 .say a:active{background:linear-gradient(var(--c),var(--c)) 0 50%/100% 1.12em no-repeat;color:var(--on,#fff);text-decoration-color:transparent}
 @media (hover:hover){.say a:hover{background:linear-gradient(var(--c),var(--c)) 0 50%/100% 1.12em no-repeat;color:var(--on,#fff);text-decoration-color:transparent}footer a:hover{text-decoration-thickness:3px}}
 a:focus-visible{outline:3px solid var(--c,currentColor);outline-offset:3px}
@@ -64,10 +65,10 @@ a:focus-visible{outline:3px solid var(--c,currentColor);outline-offset:3px}
 .out .ink path:nth-child(2){transition-delay:.3s}
 .out .ink path:nth-child(3){transition-delay:.5s}
 
-footer{font-size:clamp(18px,4.9vw,24px);line-height:1.4;color:var(--soft)}
+footer{font-size:clamp(17px,4.9vw,24px);line-height:1.4;color:var(--soft)}
 h1{font:inherit;color:var(--ink);margin-bottom:-6px}
 footer a{color:var(--ink);text-decoration-color:currentColor;text-decoration-thickness:1.5px;display:inline-block;padding:10px 0}
-@media (min-width:760px){main{padding:7vh 7vw 6vh}}
+@media (min-width:760px){main{padding:7vh 7vw 6vh}.say{font-size:clamp(28px,min(6vw,6vh),62px)}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -75,17 +76,17 @@ footer a{color:var(--ink);text-decoration-color:currentColor;text-decoration-thi
 <main>
   <p class="say">
     Hi, when I’ve got nothing to do, I make&nbsp;stuff <button class="face" type="button" aria-pressed="false" aria-label="Lights out">^_^</button>
-    So far that’s extensive free courses for
+    So far I’ve built extensive free courses for
     <a class="sql" href="https://jeremysubiakto.github.io/kenari-sql-lab/">SQL</a>,
     <a class="excel" href="https://jeremysubiakto.github.io/kenari-excel-lab/">Excel</a>
     and&nbsp;<a class="cpp" href="https://jeremysubiakto.github.io/cpp-quest/">C++</a>,
-    plus <a class="macro" href="https://macrobysubiakto.vercel.app/">MACRO</a>, which tracks your food and workouts down to the smallest detail.
-    Indonesian food is already in&nbsp;there.
+    plus <a class="macro" href="https://macrobysubiakto.vercel.app/">MACRO</a>, which tracks your food, your workouts and even your fasts, down to the most minute detail.
+    It has Indonesian food too, complete with what you’d order on Grab or&nbsp;Gojek.
   </p>
   <svg class="ink" viewBox="60 50 900 300" preserveAspectRatio="xMinYMid meet" aria-hidden="true"><path pathLength="1" d="M112 236C150 178 186 122 217 92C246 126 286 182 325 240"/><path pathLength="1" d="M402 312C468 322 540 320 612 308"/><path pathLength="1" d="M690 238C728 176 764 124 794 90C826 128 868 184 902 244"/></svg>
   <footer>
     <h1>Jeremy Subiakto</h1>
-    also on <a href="https://www.linkedin.com/in/jeremy-subiakto-2640171b9/">LinkedIn</a> and <a href="https://github.com/JeremySubiakto">GitHub</a>
+    I’m also on <a href="https://github.com/JeremySubiakto">GitHub</a> and <a href="https://www.linkedin.com/in/jeremy-subiakto-2640171b9/">LinkedIn</a>.
   </footer>
 </main>
 <script>
