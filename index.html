@@ -1,461 +1,125 @@
 <!doctype html>
-<html lang="en" data-extras="face lamp" data-stamp="seal">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Jeremy Subiakto</title>
-<meta name="description" content="Sometimes when I’m bored, I build stuff ^_^ Kenari Collection SQL Lab, Kenari Excel Lab, Macro and C++ Quest.">
+<meta name="description" content="Jeremy Subiakto makes extensive free courses for SQL, Excel and C++, and Macro, a food and workout tracker with Indonesian food in it.">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F0F0EC">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#09090A">
-<!-- tab icon, switches with dark mode -->
-<link rel="icon" href="img/icon-light-32.png" sizes="32x32" type="image/png">
-<link rel="icon" href="img/icon-light-192.png" sizes="192x192" type="image/png">
-<script>
-(function () {
-  const dark = matchMedia('(prefers-color-scheme: dark)');
-  const set = () => document.querySelectorAll('link[rel="icon"]').forEach((l) => {
-    l.href = l.getAttribute('href').replace(/icon-(light|dark)/, dark.matches ? 'icon-dark' : 'icon-light');
-  });
-  set();
-  if (dark.addEventListener) dark.addEventListener('change', set);
-})();
-</script>
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#ffffff">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#15171a">
+<link rel="icon" href="img/icon-32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="img/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
 <link rel="canonical" href="https://jeremysubiakto.github.io/links/">
 <meta property="og:title" content="Jeremy Subiakto">
-<meta property="og:description" content="Sometimes when I’m bored, I build stuff ^_^">
+<meta property="og:description" content="Hi, when I’ve got nothing to do, I make stuff ^_^">
 <meta property="og:url" content="https://jeremysubiakto.github.io/links/">
 <meta property="og:type" content="website">
 <!-- link preview, needs the full url -->
 <meta property="og:image" content="https://jeremysubiakto.github.io/links/img/share.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Name card: Jeremy Subiakto. Sometimes when I’m bored, I build stuff ^_^">
+<meta property="og:image:alt" content="Hi, when I’ve got nothing to do, I make stuff. SQL, Excel, C++ and Macro. By Jeremy Subiakto.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,420&display=swap" rel="stylesheet">
+<!-- each link uses the font of the site it goes to, only the letters it needs -->
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@800&family=Chakra+Petch:wght@600&family=Mona+Sans:wdth,wght@125,640&family=Plus+Jakarta+Sans:wght@800&text=SQLExcelC%2B%2BMACRO&display=swap" rel="stylesheet">
 <style>
-/* bento grid, light and dark */
-:root{
-  color-scheme:light dark;
-  --f:"Geist",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  --bg:#F0F0EC;--tile:#FFFFFF;--line:#E2E2DD;--tx:#121212;--tx2:#67676A;--chip:#F0F0EC;
-  --av:#121212;--avt:#FFFFFF;--goa:#FFFFFF;--hover:#C9C9C3;
-  --li:#0A66C2;--li-hover:#0958A8;--gh:#24292F;--gh-hover:#32383F;
-  --seal:#C8372D;--uv-blend:multiply;
-}
-@media (prefers-color-scheme:dark){:root{
-  --bg:#09090A;--tile:#161618;--line:#242427;--tx:#F4F4F5;--tx2:#9C9CA3;--chip:#232326;
-  --av:#F4F4F5;--avt:#09090A;--goa:#232326;--hover:#3C3C42;
-  --gh:#2D333B;--gh-hover:#373E47;--seal:#F0644F;--uv-blend:screen;
-}}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--tx);font:400 15px/1.4 var(--f)}
-.page{position:relative;max-width:440px;margin:0 auto;padding:max(16px,env(safe-area-inset-top,0px)) max(14px,env(safe-area-inset-right,0px)) max(24px,env(safe-area-inset-bottom,0px)) max(14px,env(safe-area-inset-left,0px))}
-@media (min-width:600px){.page{padding-top:56px;padding-bottom:56px}}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.tile{position:relative;min-width:0;display:flex;flex-direction:column;background:var(--tile);border:1px solid var(--line);border-radius:22px;overflow:hidden;color:inherit;text-decoration:none}
-.wide{grid-column:1 / -1}
-.me{flex-direction:row;align-items:center;gap:14px;padding:16px}
-.me > :not(.stamp){position:relative;z-index:1}
-.av{flex:none;display:grid;place-items:center;width:60px;height:60px;border-radius:50%;background:var(--av);color:var(--avt);font:600 21px/1 var(--f);letter-spacing:-.02em}
-h1{margin:0;font:600 21px/1.15 var(--f);letter-spacing:-.02em}
-.line{margin:3px 0 0;font-size:14.5px;color:var(--tx2)}
-/* the little drawings in the tiles */
-.art{display:block;position:relative;height:150px;overflow:hidden}
-.go-low .go{top:auto;bottom:14px}
-.go-low .cap{padding-right:56px}
-.c-sql{--bga:#DAE5E1;--ed:#FFFFFF;--ink:#16252D;--kw:#5620D0;--mut:#7A8A86;display:grid;grid-template-columns:1.5fr 1fr;gap:10px;padding:16px;background:var(--bga)}
-.c-sql .ed{position:relative;display:grid;align-content:start;gap:6px;padding:12px 12px 40px;border-radius:12px;background:var(--ed);color:var(--ink);font:500 11px/1.3 ui-monospace,SFMono-Regular,Menlo,monospace;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.08)}
-.c-sql .ln{display:flex;gap:9px;white-space:nowrap}
-.c-sql .ln i{font-style:normal;color:var(--mut)}
-.c-sql b{color:var(--kw);font-weight:700}
-.c-sql .run{position:absolute;left:12px;bottom:11px;padding:5px 11px;border-radius:999px;background:#F2C230;color:#1C1A14;font:700 11px/1 var(--f)}
-.c-sql .rs{display:grid;align-content:start;border-radius:12px;background:var(--ed);color:var(--ink);font:500 11.5px/1 var(--f);overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.08)}
-.c-sql .rs > span{display:flex;justify-content:space-between;gap:8px;padding:8px 10px;border-top:1px solid rgba(127,127,127,.2)}
-.c-sql .rs > .rh{border-top:0;color:var(--mut);font-weight:600}
-.c-mac{display:grid;grid-template-columns:auto 1fr;align-items:center;gap:18px;padding:16px 18px;background:radial-gradient(120% 140% at 0% 0%,#3A0A12 0%,#100909 62%);color:#FFFFFF}
-.c-mac .rc{position:relative;display:grid;place-items:center;width:112px;height:112px;border-radius:22px;background:linear-gradient(135deg,#C4122C,#7A0A18)}
-.c-mac .rc svg{position:absolute;inset:9px;width:94px;height:94px}
-.c-mac .rn{display:grid;justify-items:center;gap:2px;font:500 11px/1.1 var(--f);color:rgba(255,255,255,.85)}
-.c-mac .rn b{font:700 24px/1 var(--f);color:#FFFFFF}
-.c-mac .mb{display:grid;gap:11px}
-.c-mac .br{display:grid;grid-template-columns:1fr auto;row-gap:6px;font:500 11.5px/1 var(--f);color:rgba(255,255,255,.7)}
-.c-mac .br b{color:#FFFFFF;font-weight:700}
-.c-mac .br i{grid-column:1 / -1;height:5px;border-radius:9px;background:linear-gradient(90deg,var(--c) var(--v),rgba(255,255,255,.13) var(--v))}
-.c-xl{--sh:#FFFFFF;--hd:#F1F1EC;--ln:#E2E2DA;--ink:#1C1A14;--mut:#7B7A72;display:grid;grid-template-columns:minmax(0,1fr);align-content:center;gap:8px;height:auto;aspect-ratio:1/1;padding:12px;background:#FFF4CC}
-.c-xl .fxb{display:flex;align-items:center;gap:6px;padding:7px 8px;border-radius:8px;background:var(--sh);color:var(--ink);font:500 10px/1 ui-monospace,SFMono-Regular,Menlo,monospace;box-shadow:0 1px 2px rgba(0,0,0,.08)}
-.c-xl .fxb i{flex:none;font:italic 700 12px/1 Georgia,serif;color:#197A45}
-.c-xl .fxb .f{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.c-xl .gr{display:grid;grid-template-columns:15px repeat(3,minmax(0,1fr));border-radius:8px;overflow:hidden;background:var(--sh);color:var(--ink);font:500 10px/1 var(--f);box-shadow:0 1px 2px rgba(0,0,0,.08)}
-.c-xl .gr > span{padding:6px 4px;border-right:1px solid var(--ln);border-bottom:1px solid var(--ln);white-space:nowrap;overflow:hidden}
-.c-xl .gr .h{background:var(--hd);color:var(--mut);text-align:center;font-weight:600}
-.c-xl .gr .ans{background:#F2B705;color:#1C1A14;font-weight:700;box-shadow:inset 0 0 0 2px #197A45}
-@media (prefers-color-scheme:dark){
-  .c-sql{--bga:#06171E;--ed:#0E2830;--ink:#E8F0EC;--kw:#B79CFF;--mut:#6F8A86}
-  .c-xl{--sh:#1B1B1E;--hd:#26262A;--ln:#34343A;--ink:#EDEDED;--mut:#8E8E96;background:#231E0C}
-}
-/* c++ quest tile, always dark */
-.c-cqc{padding:14px;background:radial-gradient(130% 120% at 85% 0%,#3A1640 0%,#120B1F 62%)}
-.c-cqc .ed{display:grid;align-content:start;gap:3px;height:100%;padding:10px 12px;border-radius:12px;background:rgba(26,15,46,.92);border:1px solid rgba(178,165,255,.2);color:#D9C1D2;font:500 11px/1.3 ui-monospace,SFMono-Regular,Menlo,monospace;overflow:hidden}
-.c-cqc .ln{display:flex;gap:10px;white-space:pre}
-.c-cqc .ln i{font-style:normal;color:#6E5A82}
-.c-cqc em{font-style:normal}
-.c-cqc .tp{color:#B2A5FF}
-.c-cqc .ts{color:#FFD29A}
-.c-cqc .tk{color:#FF6FAE;font-weight:700}
-.c-cqc .tl{color:#FFB38A}
-.cq-run{display:flex;align-items:center;gap:10px;margin-top:7px;white-space:nowrap}
-.cq-run b{padding:5px 11px;border-radius:999px;background:linear-gradient(90deg,#FF6FAE,#FFA587);color:#1A0F2E;font:700 11px/1 var(--f)}
-.cq-run span{color:#7EE8C4}
-/* small phones, so the query fits */
-@media (max-width:359px){.c-sql{grid-template-columns:1.7fr 1fr}.c-sql .ed{font-size:9.5px}}
-.cap{display:grid;gap:3px;padding:12px 14px 14px}
-.t{font:600 16px/1.2 var(--f);letter-spacing:-.01em}
-.d{font-size:13px;line-height:1.35;color:var(--tx2)}
-.chip{justify-self:start;margin-top:6px;padding:4px 9px;border-radius:999px;background:var(--chip);font:500 12px/1.2 var(--f);color:var(--tx2)}
-.go{position:absolute;right:10px;top:10px;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--goa);color:var(--tx);box-shadow:0 1px 3px rgba(0,0,0,.2)}
-.go svg{width:16px;height:16px}
-/* linkedin + github */
-.socials{display:grid;grid-template-rows:1fr 1fr;gap:10px;min-width:0}
-.btn{justify-content:space-between;gap:12px;padding:14px;color:#FFFFFF}
-.btn .go{position:static}
-.li{background:var(--li);border-color:var(--li)}
-.gh{background:var(--gh);border-color:var(--gh)}
-.lih{display:flex;justify-content:space-between;align-items:flex-start}
-.li-ic{display:block;width:40px;height:40px;fill:currentColor}
-.lit{font:600 16px/1.2 var(--f)}
-a.tile{transition:border-color .15s ease,transform .15s ease,background-color .15s ease}
-a.tile:hover{border-color:var(--hover);transform:translateY(-1px)}
-a.li:hover{background:var(--li-hover);border-color:var(--li-hover)}
-a.gh:hover{background:var(--gh-hover);border-color:var(--gh-hover)}
-a.tile:active{transform:scale(.99)}
-a.tile:focus-visible{outline:3px solid var(--tx);outline-offset:3px}
-/* the ^_^ stamp */
-.me.stamped > div{padding-right:68px}
-.stamp{position:absolute;top:50%;right:16px;translate:0 -50%;z-index:2;display:grid;justify-items:center;align-content:center;color:var(--ink,var(--tx));opacity:var(--op,.32);rotate:var(--rot,-6deg);cursor:pointer;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent;-webkit-mask:var(--grain,none) 0 0/96px 96px;mask:var(--grain,none) 0 0/96px 96px}
-.stamp:focus-visible{outline:none;opacity:.75}
-.stamp b{font:800 19px/1 var(--f);letter-spacing:.02em;white-space:nowrap}
-.st-seal{--ink:var(--seal);--op:.5;--rot:5deg;width:48px;height:48px;border:3px solid currentColor;border-radius:10px}
-.st-seal b{font-size:15px}
-.stamp.press{animation:press .32s cubic-bezier(.2,1.5,.4,1)}
-@keyframes press{from{scale:1.35;opacity:0}}
-/* uv light: hidden print that shows under your finger or mouse */
-.lamp{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:5;opacity:0;transition:opacity .45s ease;mix-blend-mode:var(--uv-blend);-webkit-mask-image:radial-gradient(circle 130px at var(--mx,50%) var(--my,50%),#000 0,rgba(0,0,0,.72) 40%,transparent 100%);mask-image:radial-gradient(circle 130px at var(--mx,50%) var(--my,50%),#000 0,rgba(0,0,0,.72) 40%,transparent 100%)}
-.lamp.on{opacity:1}
-.lamp canvas{position:absolute;left:var(--lx,50%);top:var(--ly,50%);translate:-50% -50%}
-@media (prefers-reduced-motion:reduce){
-  a.tile{transition:none}a.tile:hover,a.tile:active{transform:none}
-  .stamp.press{animation:none}
-}
+/* georgia stretched to literata's width, so the text doesn't jump when the font loads */
+@font-face{font-family:"Georgia wide";src:local("Georgia");size-adjust:107.1%;ascent-override:110%;descent-override:29%;line-gap-override:0%}
+:root{--bg:#fff;--ink:#17191c;--soft:#5b6067;--sql:#0d7f78;--excel:#f2b705;--cpp:#ff5fa2;--macro:#ff2d40}
+@media (prefers-color-scheme:dark){:root{--bg:#15171a;--ink:#f0efeb;--soft:#a3a8ae;--sql:#58c9bd;--cpp:#ff7fb4;--macro:#ff4a5a}}
+.out{--bg:#0b0618;--ink:#9a8bdc;--soft:#8d7fd0;--sql:#5cffe0;--excel:#fff04a;--cpp:#ff5cc8;--macro:#b8ff3d;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;background:var(--bg);transition:background-color .3s}
+body{background:var(--bg);color:var(--ink);font-family:Literata,"Georgia wide",Georgia,serif;font-optical-sizing:auto;transition:background-color .3s,color .3s}
+main{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;padding:max(26px,env(safe-area-inset-top)) max(22px,env(safe-area-inset-right)) max(22px,env(safe-area-inset-bottom)) max(22px,env(safe-area-inset-left))}
+
+.say{font-size:clamp(23px,8.15vw,70px);line-height:1.26;font-weight:420;letter-spacing:-.018em;text-wrap:pretty;max-width:19em}
+a{color:inherit;text-decoration-line:underline;text-decoration-color:var(--c);text-decoration-thickness:.095em;text-underline-offset:.13em;text-decoration-skip-ink:none;-webkit-tap-highlight-color:transparent;border-radius:2px}
+.say a{white-space:nowrap;padding:.2em 0;transition:color .12s}
+.say .sql,.say .excel{padding:.33em 0}
+.say a:active{background:linear-gradient(var(--c),var(--c)) 0 50%/100% 1.12em no-repeat;color:var(--on,#fff);text-decoration-color:transparent}
+@media (hover:hover){.say a:hover{background:linear-gradient(var(--c),var(--c)) 0 50%/100% 1.12em no-repeat;color:var(--on,#fff);text-decoration-color:transparent}footer a:hover{text-decoration-thickness:3px}}
+a:focus-visible{outline:3px solid var(--c,currentColor);outline-offset:3px}
+.sql{--c:var(--sql);font-family:"Mona Sans",sans-serif;font-stretch:125%;font-weight:640;font-size:.865em;letter-spacing:-.03em}
+.excel{--c:var(--excel);--on:#1a1710;font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;font-size:.93em;letter-spacing:-.045em}
+.cpp{--c:var(--cpp);--on:#1a0f2e;font-family:"Chakra Petch",sans-serif;font-weight:600;font-size:.985em;letter-spacing:-.02em}
+.macro{--c:var(--macro);font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:1.07em;letter-spacing:.004em}
+
+.face{appearance:none;border:0;background:none;color:inherit;font:inherit;font-size:.86em;font-variation-settings:"opsz" 7;letter-spacing:0;padding:.3em 0;margin:-.3em -.12em;width:2.45em;text-align:center;cursor:pointer;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+.face:focus-visible{outline:3px solid currentColor;outline-offset:-4px;border-radius:4px}
+
+/* lights out: the links glow and a face shows up that was there all along */
+.out .say a{color:var(--c);text-shadow:0 0 .5em color-mix(in srgb,var(--c) 55%,transparent)}
+.out .say a:active{color:#0b0618;text-shadow:none}
+@media (hover:hover){.out .say a:hover{color:#0b0618;text-shadow:none}}
+.ink{flex:1 1 0;min-height:18px;max-height:190px;width:100%;margin:auto 0;padding:26px 0;opacity:0;transition:opacity .2s}
+.ink path{fill:none;stroke:#b8ff3d;stroke-width:26;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1;filter:drop-shadow(0 0 16px rgba(184,255,61,.75))}
+.out .ink{opacity:1}
+.out .ink path{stroke-dashoffset:0;transition:stroke-dashoffset .34s ease-out}
+.out .ink path:nth-child(2){transition-delay:.3s}
+.out .ink path:nth-child(3){transition-delay:.5s}
+
+footer{font-size:clamp(18px,4.9vw,24px);line-height:1.4;color:var(--soft)}
+h1{font:inherit;color:var(--ink);margin-bottom:-6px}
+footer a{color:var(--ink);text-decoration-color:currentColor;text-decoration-thickness:1.5px;display:inline-block;padding:10px 0}
+@media (min-width:760px){main{padding:7vh 7vw 6vh}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<div class="page">
-  <main class="grid">
-    <section class="tile wide me" aria-label="About">
-      <span class="av" aria-hidden="true">JS</span>
-      <div>
-        <h1>Jeremy Subiakto</h1>
-        <p class="line">Sometimes when I’m bored, I build stuff</p>
-      </div>
-    </section>
-
-    <a class="tile wide go-low" href="https://jeremysubiakto.github.io/kenari-sql-lab/">
-      <span class="art c-sql" aria-hidden="true">
-        <span class="ed"><span class="ln"><i>1</i><span><b>SELECT</b> city, <b>COUNT</b>(*)</span></span><span class="ln"><i>2</i><span><b>FROM</b> customers</span></span><span class="ln"><i>3</i><span><b>GROUP BY</b> city;</span></span><span class="run">Run</span></span>
-        <span class="rs"><span class="rh"><span>city</span><span>count</span></span><span><span>Bandung</span><span>412</span></span><span><span>Bogor</span><span>305</span></span><span><span>Depok</span><span>268</span></span></span>
-      </span>
-      <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4.5 11.5l7-7M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      <span class="cap">
-        <span class="t">Kenari Collection SQL Lab</span>
-        <span class="d">Learn SQL free, from zero to pro, on a made-up bank’s data.</span>
-        <span class="chip">198 missions · 10 levels</span>
-      </span>
-    </a>
-
-    <a class="tile wide go-low" href="https://macrobysubiakto.vercel.app/">
-      <span class="art c-mac" aria-hidden="true">
-        <span class="rc"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="26" fill="none" stroke="rgba(255,255,255,.25)" stroke-width="6"/><circle cx="32" cy="32" r="26" fill="none" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-dasharray="109 164" transform="rotate(-90 32 32)"/></svg><span class="rn"><b>740</b>left</span></span>
-        <span class="mb"><span class="br" style="--c:#12B29F;--v:69%"><span>Protein</span><span><b>96</b> / 140 g</span><i></i></span><span class="br" style="--c:#F0A012;--v:73%"><span>Carbs</span><span><b>168</b> / 230 g</span><i></i></span><span class="br" style="--c:#A855F7;--v:67%"><span>Fat</span><span><b>47</b> / 70 g</span><i></i></span></span>
-      </span>
-      <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4.5 11.5l7-7M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      <span class="cap">
-        <span class="t">Macro</span>
-        <span class="d">Calorie, macro and training tracking built for how Indonesia eats.</span>
-      </span>
-    </a>
-
-    <a class="tile wide go-low" href="https://jeremysubiakto.github.io/cpp-quest/">
-      <span class="art c-cqc" aria-hidden="true">
-        <span class="ed"><span class="ln"><i>1</i><span><em class="tp">#include</em> <em class="ts">&lt;iostream&gt;</em></span></span><span class="ln"><i>2</i><span><em class="tk">int</em> main() {</span></span><span class="ln"><i>3</i><span>  <em class="tl">std::cout</em> &lt;&lt; <em class="ts">"Hello, world!"</em>;</span></span><span class="ln"><i>4</i><span>}</span></span><span class="cq-run"><b>▶ Run</b><span>› Hello, world!</span></span></span>
-      </span>
-      <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4.5 11.5l7-7M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-      <span class="cap">
-        <span class="t">C++ Quest</span>
-        <span class="d">Learn C++ free, from your first program to LeetCode classics.</span>
-      </span>
-    </a>
-
-    <a class="tile half" href="https://jeremysubiakto.github.io/kenari-excel-lab/">
-      <span class="art c-xl" aria-hidden="true">
-        <span class="fxb"><i>fx</i><span class="f">=SUMIFS(B2:B4,A2:A4,"Bogor")</span></span>
-        <span class="gr"><span class="h"></span><span class="h">A</span><span class="h">B</span><span class="h">C</span><span class="h">1</span><span>Region</span><span>Sales</span><span>Total</span><span class="h">2</span><span>Bogor</span><span>1,240</span><span class="ans">2,755</span><span class="h">3</span><span>Depok</span><span>980</span><span></span><span class="h">4</span><span>Bogor</span><span>1,515</span><span></span></span>
-      </span>
-      <span class="cap">
-        <span class="t">Kenari Excel Lab</span>
-        <span class="d">Learn Excel free, from formulas to VBA macros.</span>
-      </span>
-    </a>
-
-    <div class="half socials">
-      <a class="tile btn li" href="https://www.linkedin.com/in/jeremy-subiakto-2640171b9/">
-        <span class="lih">
-          <svg class="li-ic" viewBox="0 0 24 24" role="img" aria-label="LinkedIn logo"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
-          <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4.5 11.5l7-7M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        </span>
-        <span class="lit">LinkedIn</span>
-      </a>
-      <a class="tile btn gh" href="https://github.com/JeremySubiakto">
-        <span class="lih">
-          <svg class="li-ic" viewBox="0 0 24 24" role="img" aria-label="GitHub logo"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
-          <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M4.5 11.5l7-7M6 4.5h5.5V10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
-        </span>
-        <span class="lit">GitHub</span>
-      </a>
-    </div>
-  </main>
-</div>
+<main>
+  <p class="say">
+    Hi, when I’ve got nothing to do, I make&nbsp;stuff <button class="face" type="button" aria-pressed="false" aria-label="Lights out">^_^</button>
+    So far that’s extensive free courses for
+    <a class="sql" href="https://jeremysubiakto.github.io/kenari-sql-lab/">SQL</a>,
+    <a class="excel" href="https://jeremysubiakto.github.io/kenari-excel-lab/">Excel</a>
+    and&nbsp;<a class="cpp" href="https://jeremysubiakto.github.io/cpp-quest/">C++</a>,
+    plus <a class="macro" href="https://macrobysubiakto.vercel.app/">MACRO</a>, which tracks your food and workouts down to the smallest detail.
+    Indonesian food is already in&nbsp;there.
+  </p>
+  <svg class="ink" viewBox="60 50 900 300" preserveAspectRatio="xMinYMid meet" aria-hidden="true"><path pathLength="1" d="M112 236C150 178 186 122 217 92C246 126 286 182 325 240"/><path pathLength="1" d="M402 312C468 322 540 320 612 308"/><path pathLength="1" d="M690 238C728 176 764 124 794 90C826 128 868 184 902 244"/></svg>
+  <footer>
+    <h1>Jeremy Subiakto</h1>
+    also on <a href="https://www.linkedin.com/in/jeremy-subiakto-2640171b9/">LinkedIn</a> and <a href="https://github.com/JeremySubiakto">GitHub</a>
+  </footer>
+</main>
 <script>
-/* the ^_^ stamp and the uv light, the page works without them */
+// ^_^ blinks, looks at what you point at, and turns the lights out when you tap it
 (function () {
-  'use strict';
   const root = document.documentElement;
-  const page = document.querySelector('.page');
-  const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const isDark = () => matchMedia('(prefers-color-scheme: dark)').matches;
-  const has = (x) => (' ' + (root.dataset.extras || '') + ' ').indexOf(' ' + x + ' ') >= 0;
-  const whenIdle = (fn) => (window.requestIdleCallback ? requestIdleCallback(fn, { timeout: 1200 }) : setTimeout(fn, 150));
-  const STYLES = ['seal'];
+  const face = document.querySelector('.face');
+  const bars = [...document.querySelectorAll('meta[name="theme-color"]')].map((m) => [m, m.content]);
+  const out = () => root.classList.contains('out');
+  const set = (s) => { face.textContent = s; };
+  const rest = () => set(out() ? 'o_o' : '^_^');
 
-  /* draws the hidden uv print (same one as in the sql lab) */
-  const TAU = Math.PI * 2;
-  const LACE = [[18, 0.12, 0.075, 9, 0, 0, 0, 0.8], [27, 0.3, 0.07, 9, 0.022, 27, 1, 0.95], [36, 0.5, 0.095, 12, 0.03, 36, 1, 1], [48, 0.74, 0.1, 16, 0.03, 48, 1, 1], [64, 0.93, 0.035, 32, 0, 0, 0, 0.75]];
-  const UV = { light: '86,32,208', dark: '168,132,255' };
-  const WORDS = { inner: 'JEREMY SUBIAKTO · ', middle: 'SOMETIMES WHEN I’M BORED, I BUILD STUFF · ', big: 'JS' };
-  function rosette(cv, size, rgb, alpha, add) {
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
-    cv.width = cv.height = Math.round(size * dpr);
-    cv.style.width = cv.style.height = size + 'px';
-    const c = cv.getContext('2d');
-    c.setTransform(dpr, 0, 0, dpr, size / 2 * dpr, size / 2 * dpr);
-    const R = size / 2 * 0.985;
-    c.lineWidth = 0.5;
-    c.globalCompositeOperation = add ? 'lighter' : 'source-over';
-    LACE.forEach((b) => {
-      c.strokeStyle = 'rgba(' + rgb + ',' + (alpha * b[7]) + ')';
-      const steps = Math.max(420, Math.max(b[3], b[5]) * 12);
-      for (let k = 0; k < b[0]; k++) {
-        const ph = k / b[0] * TAU + 0.6;
-        c.beginPath();
-        for (let i = 0; i <= steps; i++) {
-          const t = i / steps * TAU;
-          const r = R * (b[1] + b[2] * Math.cos(b[3] * t + ph) + b[4] * Math.cos(b[5] * t - b[6] * ph));
-          if (i) c.lineTo(r * Math.cos(t), r * Math.sin(t)); else c.moveTo(r * Math.cos(t), r * Math.sin(t));
-        }
-        c.closePath();
-        c.stroke();
+  function blink() {
+    setTimeout(() => {
+      if (face.textContent === '^_^' || face.textContent === 'o_o') {
+        set('-_-');
+        setTimeout(() => { if (face.textContent === '-_-') rest(); }, 140);
       }
-    });
-    return c;
+      blink();
+    }, 2600 + Math.random() * 3200);
   }
-  /* tiny text in a circle */
-  function ring(c, text, r, px) {
-    c.save();
-    c.font = '700 ' + px + 'px Geist, system-ui, sans-serif';
-    const sx = 0.82, gap = px * 0.1;
-    const adv = Array.from(text).map((ch) => c.measureText(ch).width * sx + gap);
-    const total = adv.reduce((a, b) => a + b, 0);
-    const reps = Math.max(1, Math.floor(TAU * r / total));
-    const k = TAU * r / (reps * total);
-    let s = 0;
-    for (let q = 0; q < reps; q++) {
-      Array.from(text).forEach((ch, i) => {
-        const a = adv[i] * k;
-        c.save();
-        c.rotate((s + a / 2) / r);
-        c.translate(0, -r);
-        c.scale(sx, 1);
-        c.fillText(ch, -c.measureText(ch).width / 2, 0);
-        c.restore();
-        s += a;
-      });
-    }
-    c.restore();
-  }
-  function uvPrint(cv, size) {
-    const dark = isDark();
-    const rgb = UV[dark ? 'dark' : 'light'];
-    const c = rosette(cv, size, rgb, dark ? 0.62 : 0.5, dark);
-    const R = size / 2 * 0.985;
-    c.globalCompositeOperation = 'source-over';
-    c.fillStyle = 'rgb(' + rgb + ')';
-    c.globalAlpha = 0.85;
-    ring(c, WORDS.inner, R * 0.505, size * 0.0316);
-    ring(c, WORDS.middle, R * 0.74, size * 0.021);
-    ring(c, WORDS.inner, R * 0.3, size * 0.0263);
-    c.globalAlpha = 0.9;
-    c.save();
-    c.font = '700 ' + Math.round(R * 0.42) + 'px Geist, system-ui, sans-serif';
-    c.textAlign = 'center';
-    c.textBaseline = 'middle';
-    c.scale(0.86, 1);
-    c.fillText(WORDS.big, 0, R * 0.02);
-    c.restore();
-    c.globalAlpha = 1;
-  }
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) blink();
 
-  /* speckles, so the stamp looks a bit worn */
-  function grain() {
-    const c = document.createElement('canvas');
-    c.width = c.height = 96;
-    const g = c.getContext('2d');
-    g.fillStyle = '#000';
-    g.fillRect(0, 0, 96, 96);
-    g.globalCompositeOperation = 'destination-out';
-    for (let i = 0; i < 900; i++) {
-      g.fillStyle = 'rgba(0,0,0,' + (0.15 + Math.random() * 0.5).toFixed(2) + ')';
-      g.beginPath();
-      g.arc(Math.random() * 96, Math.random() * 96, 0.3 + Math.random() * 1.1, 0, Math.PI * 2);
-      g.fill();
-    }
-    for (let i = 0; i < 7; i++) {
-      g.fillStyle = 'rgba(0,0,0,0.3)';
-      g.beginPath();
-      g.arc(Math.random() * 96, Math.random() * 96, 3 + Math.random() * 5, 0, Math.PI * 2);
-      g.fill();
-    }
-    root.style.setProperty('--grain', 'url(' + c.toDataURL() + ')');
-  }
+  face.addEventListener('click', () => {
+    face.setAttribute('aria-pressed', root.classList.toggle('out'));
+    bars.forEach(([m, c]) => { m.content = out() ? '#0b0618' : c; });
+    rest();
+  });
 
-  let undo = [];
-  function clear() { undo.forEach((f) => f()); undo = []; }
-  function setupFace() {
-    const style = root.dataset.stamp;
-    if (STYLES.indexOf(style) < 0) return;
-    const st = document.createElement('span');
-    st.className = 'stamp st-' + style;
-    st.setAttribute('role', 'button');
-    st.tabIndex = 0;
-    st.setAttribute('aria-label', 'Change the face on the stamp');
-    const face = document.createElement('b');
-    st.append(face);
-    const tile = document.querySelector('.me');
-    tile.append(st);
-    tile.classList.add('stamped');
-    /* all the faces */
-    const F = { rest: '^_^', blink: '-_-', tile: '^o^', li: '^_~', gh: '*_*', bored: '._.', taps: ['^o^', '>_<', '^_~', 'o_o', '^_^'] };
-    let mood = '', k = 0, idle = 0, blinkT = 0;
-    const set = (s) => {
-      if (s === mood) return;
-      mood = s;
-      face.textContent = s;
-      if (!calm()) { st.classList.remove('press'); void st.offsetWidth; st.classList.add('press'); }
-    };
-    const wake = () => { clearTimeout(idle); if (mood === F.bored) set(F.rest); idle = setTimeout(() => set(F.bored), 7000); };
-    const blink = () => {
-      if (mood === F.rest) { face.textContent = F.blink; setTimeout(() => { face.textContent = mood; }, 150); }
-      blinkT = setTimeout(blink, 2600 + Math.random() * 2600);
-    };
-    const tap = () => { const s = F.taps[k++ % F.taps.length]; mood = ''; set(s); wake(); };
-    const onKey = (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); tap(); } };
-    const kind = (t) => (t.classList.contains('li') ? F.li : t.classList.contains('gh') ? F.gh : F.tile);
-    const tiles = Array.from(document.querySelectorAll('a.tile'));
-    const enter = (e) => { set(kind(e.currentTarget)); wake(); };
-    const leave = () => { set(F.rest); wake(); };
-    const any = () => wake();
-    st.addEventListener('click', tap);
-    st.addEventListener('keydown', onKey);
-    tiles.forEach((t) => {
-      t.addEventListener('pointerenter', enter);
-      t.addEventListener('pointerleave', leave);
-      t.addEventListener('focus', enter);
-      t.addEventListener('blur', leave);
-    });
-    document.addEventListener('pointermove', any, { passive: true });
-    document.addEventListener('touchstart', any, { passive: true });
-    document.addEventListener('keydown', any);
-    set(F.rest);
-    wake();
-    if (!calm()) blinkT = setTimeout(blink, 1800);
-    undo.push(() => {
-      clearTimeout(idle);
-      clearTimeout(blinkT);
-      document.removeEventListener('pointermove', any);
-      document.removeEventListener('touchstart', any);
-      document.removeEventListener('keydown', any);
-      tiles.forEach((t) => {
-        t.removeEventListener('pointerenter', enter);
-        t.removeEventListener('pointerleave', leave);
-        t.removeEventListener('focus', enter);
-        t.removeEventListener('blur', leave);
-      });
-      st.remove();
-      tile.classList.remove('stamped');
-    });
+  for (const a of document.links) {
+    const look = a.href.includes('linkedin') ? '^_~' : a.href.includes('github.com') ? '*_*' : '^o^';
+    a.addEventListener('pointerenter', () => set(look));
+    a.addEventListener('pointerleave', rest);
   }
-
-  function setupLamp() {
-    const grid = document.querySelector('.grid');
-    const lamp = document.createElement('div');
-    lamp.className = 'lamp';
-    lamp.setAttribute('aria-hidden', 'true');
-    const cv = document.createElement('canvas');
-    lamp.append(cv);
-    page.append(lamp);
-    const size = Math.round(Math.max(grid.offsetWidth, grid.offsetHeight) * 1.15);
-    lamp.style.setProperty('--lx', (grid.offsetLeft + grid.offsetWidth / 2) + 'px');
-    lamp.style.setProperty('--ly', (grid.offsetTop + grid.offsetHeight / 2) + 'px');
-    let drawn = false;
-    const draw = () => { if (!drawn) { drawn = true; uvPrint(cv, size); } };
-    document.fonts.ready.then(() => whenIdle(draw));
-    let timer = 0;
-    const show = (x, y) => {
-      draw();
-      const r = page.getBoundingClientRect();
-      lamp.style.setProperty('--mx', (x - r.left) + 'px');
-      lamp.style.setProperty('--my', (y - r.top) + 'px');
-      lamp.classList.add('on');
-      clearTimeout(timer);
-      timer = setTimeout(() => lamp.classList.remove('on'), 900);
-    };
-    const onPointer = (e) => { if (e.pointerType === 'mouse' || e.pointerType === 'pen') show(e.clientX, e.clientY); };
-    const onTouch = (e) => { const t = e.touches[0]; if (t) show(t.clientX, t.clientY); };
-    document.addEventListener('pointermove', onPointer);
-    document.addEventListener('touchstart', onTouch, { passive: true });
-    document.addEventListener('touchmove', onTouch, { passive: true });
-    undo.push(() => {
-      document.removeEventListener('pointermove', onPointer);
-      document.removeEventListener('touchstart', onTouch);
-      document.removeEventListener('touchmove', onTouch);
-      clearTimeout(timer);
-      lamp.remove();
-    });
-  }
-
-  function apply() {
-    clear();
-    if (has('face')) setupFace();
-    if (has('lamp')) setupLamp();
-  }
-  grain();
-  apply();
-  /* redraw when dark mode changes */
-  const scheme = matchMedia('(prefers-color-scheme: dark)');
-  if (scheme.addEventListener) scheme.addEventListener('change', apply);
-  window.LinkExtras = { apply };
 })();
 </script>
 </body>
